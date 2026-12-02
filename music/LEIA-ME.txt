@@ -1,0 +1,2 @@
+Coloque aqui arquivos .wav (sua propria musica) para tocar no launcher.
+A aba Menu lista eles. Nenhuma musica do jogo e incluida.
